@@ -1,0 +1,109 @@
+.category-section {
+  padding: 80px 5%;
+  background-color: #f8f9fa;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 320px 320px;
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.category-item {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #0D2B45; 
+  overflow: hidden;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.category-item:hover {
+  transform: translateY(-5px);
+}
+
+.large-item {
+  grid-column: 1 / 3;
+  grid-row: 1 / 3;
+}
+
+.category-column {
+  grid-column: 3 / 5;
+  grid-row: 1 / 3;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.small-item { flex: 1; }
+.category-row { flex: 1; display: flex; gap: 20px; }
+.mini-item { flex: 1; }
+
+/* Unified Overlay: Standardized for ALL items to be Bottom-Left aligned */
+.category-overlay {
+  position: absolute;
+  inset: 0;
+  /* Dark gradient at the bottom to make white text readable */
+  background: linear-gradient(to top, rgba(13, 43, 69, 0.85) 0%, rgba(13, 43, 69, 0.2) 60%, transparent 100%);
+  display: flex;
+  align-items: flex-end; /* Aligns content to the bottom */
+  justify-content: flex-start; /* Aligns content to the left */
+  padding: 25px;
+  text-align: left;
+}
+
+.category-info h3 {
+  color: #FFFFFF;
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  font-weight: 900;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.seafoam-text { 
+  color: #90E0EF !important; 
+}
+
+.category-info p {
+  color: #EEDFCC;
+  font-size: 0.85rem;
+  margin: 0 0 12px 0;
+}
+
+.white-btn {
+  border: 2px solid #FFFFFF !important;
+  color: #FFFFFF !important;
+  background: transparent !important;
+  font-size: 0.8rem !important;
+  padding: 6px 18px !important;
+}
+
+.white-btn:hover {
+  background: #FFFFFF !important;
+  color: #0D2B45 !important;
+}
+
+/* Small adjustments for the mini-items so they aren't cramped */
+.mini-btn {
+  padding: 4px 12px !important;
+  font-size: 0.7rem !important;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .grid-container {
+    display: flex;
+    flex-direction: column;
+  }
+  .category-item { min-height: 300px; }
+  .category-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+}

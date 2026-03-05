@@ -1,0 +1,37 @@
+.btn {
+  padding: 12px 26px;
+  border: none;
+  border-radius: 2px; /* Rugged, sharp aesthetic */
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: inline-block;
+}
+
+.primary {
+  background-color: #0077B6; /* Ocean Blue */
+  color: #FFFFFF;
+}
+
+.primary:hover {
+  background-color: #0D2B45; /* Deep Navy */
+}
+
+.secondary {
+  background-color: #0D2B45; /* Deep Navy */
+  color: #FFFFFF;
+}
+
+.outline {
+  background-color: transparent;
+  border: 2px solid #0D2B45;
+  color: #0D2B45;
+}
+
+.outline:hover {
+  background-color: #90E0EF; /* Seafoam */
+  border-color: #90E0EF;
+}

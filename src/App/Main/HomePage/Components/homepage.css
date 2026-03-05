@@ -1,0 +1,47 @@
+.homepage-wrapper {
+  font-family: 'Inter', sans-serif;
+  color: #0D2B45; /* Deep Navy */
+}
+
+/* Background section using Sand Beige as requested */
+.container-sand {
+  background-color: #EEDFCC;
+  padding: 20px 0;
+}
+
+.service-highlights {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 5%;
+  background-color: #FFFFFF;
+  border-top: 1px solid #EEDFCC;
+}
+
+.highlight-item {
+  text-align: center;
+}
+
+.highlight-item span {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.highlight-item h4 {
+  margin: 10px 0 5px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.highlight-item p {
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.footer-simple {
+  padding: 40px 5%;
+  background-color: #0D2B45;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 0.8rem;
+}

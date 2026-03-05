@@ -1,0 +1,117 @@
+/* 1. Main Section Container */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: #0D2B45; 
+}
+
+/* 2. The Ocean Background Image Layer */
+.hero-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* THE CULPRIT WAS HERE - ADDED THE IMAGE LINK BELOW */
+  background-image: url('https://images.unsplash.com/photo-1505118380757-91f5f5632de0?q=80&w=1200');
+  background-size: cover;
+  background-position: center;
+  z-index: 1; 
+}
+
+/* 3. The Dark Gradient */
+.hero-bg-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(13, 43, 69, 0.9) 20%, rgba(13, 43, 69, 0.3) 100%);
+  z-index: 2;
+}
+
+/* 4. Content Container */
+.hero-container {
+  position: relative;
+  z-index: 10; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 60px 0;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 550px;
+  color: #FFFFFF;
+  text-align: left;
+}
+
+.hero-subtitle {
+  color: #90E0EF; 
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  line-height: 1.1;
+  margin: 0 0 20px 0;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.hero-description {
+  color: #EEDFCC; 
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* 6. Main Foreground Image */
+.hero-main-photo-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  z-index: 15; 
+}
+
+.hero-main-img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border: 8px solid rgba(255, 255, 255, 0.2); 
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+  border-radius: 4px;
+  display: block;
+  object-fit: cover;
+}
+
+/* 7. Responsive Adjustments */
+@media (max-width: 992px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 80px 0;
+  }
+  .hero-content {
+    text-align: center;
+    max-width: 100%;
+    margin-bottom: 50px;
+  }
+  .hero-bg-overlay::after {
+    background: rgba(13, 43, 69, 0.8);
+  }
+  .hero-main-photo-wrapper {
+    justify-content: center;
+  }
+}
